@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(var(--neon-cyan) / 0.5) hsl(var(--dark-bg) / 0.3);
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: hsl(var(--dark-bg) / 0.3);
+}
+
+*::-webkit-scrollbar-thumb {
+  background: hsl(var(--neon-cyan) / 0.5);
+  border-radius: 4px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--neon-cyan) / 0.8);
+}
+
+@layer base {
+  :root {
+    --dark-bg: 240 10% 4%;
+    --dark-card: 240 10% 8%;
+    --dark-accent: 240 10% 12%;
+    --neon-cyan: 190 100% 50%;
+    --neon-magenta: 300 100% 50%;
+    --neon-purple: 270 100% 50%;
+    --text-primary: 0 0% 98%;
+    --text-secondary: 0 0% 70%;
+    --border-glow: 190 100% 50%;
+
+    --background: var(--dark-bg);
+    --foreground: var(--text-primary);
+    --card: var(--dark-card);
+    --card-foreground: var(--text-primary);
+    --primary: var(--neon-cyan);
+    --primary-foreground: var(--dark-bg);
+    --secondary: var(--neon-magenta);
+    --secondary-foreground: var(--text-primary);
+    --accent: var(--neon-purple);
+    --accent-foreground: var(--text-primary);
+    --muted: var(--dark-accent);
+    --muted-foreground: var(--text-secondary);
+    --border: 240 10% 15%;
+    --input: var(--dark-accent);
+    --ring: var(--neon-cyan);
+    --radius: 0.5rem;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    background: linear-gradient(135deg, hsl(var(--dark-bg)), hsl(240 10% 8%), hsl(270 20% 12%));
+    font-family: 'Inter', sans-serif;
+    font-smooth: antialiased;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+  }
+}
+
+@layer components {
+  .neon-glow {
+    @apply transition-all duration-300;
+    box-shadow: 0 0 20px hsl(var(--neon-cyan) / 0.3);
+  }
+
+  .neon-glow:hover {
+    box-shadow: 0 0 40px hsl(var(--neon-cyan) / 0.6), 0 0 60px hsl(var(--neon-cyan) / 0.3);
+  }
+
+  .neon-border {
+    @apply border;
+    border-color: hsl(var(--neon-cyan) / 0.3);
+    box-shadow: inset 0 0 20px hsl(var(--neon-cyan) / 0.1), 0 0 20px hsl(var(--neon-cyan) / 0.2);
+  }
+
+  .neon-border:hover {
+    border-color: hsl(var(--neon-cyan) / 0.6);
+    box-shadow: inset 0 0 20px hsl(var(--neon-cyan) / 0.15), 0 0 30px hsl(var(--neon-cyan) / 0.4);
+  }
+
+  .glass-card {
+    @apply backdrop-blur-md bg-opacity-20 border border-white border-opacity-10 rounded-xl;
+    background: hsl(var(--dark-card) / 0.4);
+  }
+
+  .glow-text {
+    @apply text-transparent bg-clip-text;
+    background-image: linear-gradient(135deg, hsl(var(--neon-cyan)), hsl(var(--neon-magenta)));
+    text-shadow: 0 0 30px hsl(var(--neon-cyan) / 0.5);
+  }
+
+  .gradient-btn {
+    @apply px-6 py-2 rounded-lg font-semibold transition-all duration-300;
+    background: linear-gradient(135deg, hsl(var(--neon-cyan)), hsl(var(--neon-magenta)));
+    box-shadow: 0 0 20px hsl(var(--neon-cyan) / 0.4), 0 0 40px hsl(var(--neon-magenta) / 0.2);
+  }
+
+  .gradient-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 30px hsl(var(--neon-cyan) / 0.6), 0 0 60px hsl(var(--neon-magenta) / 0.4);
+  }
+
+  .smooth-scroll {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

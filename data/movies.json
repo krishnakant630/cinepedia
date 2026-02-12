@@ -1,0 +1,230 @@
+{
+  "editorsPicksMovies": [
+    {
+      "id": 1,
+      "title": "Eddie the Eagle",
+      "type": "Movie",
+      "year": 2016,
+      "poster": "/posters/eddie-the-eagle.jpg",
+      "status": "In Theatre"
+    },
+    {
+      "id": 2,
+      "title": "Saltburn",
+      "type": "Movie",
+      "year": 2023,
+      "poster": "/posters/saltburn.jpg",
+      "status": "In Theatre"
+    },
+    {
+      "id": 3,
+      "title": "Haider",
+      "type": "Movie",
+      "year": 2014,
+      "poster": "/posters/haider.jpg",
+      "status": "OTT Release"
+    },
+    {
+      "id": 4,
+      "title": "Eyes Wide Shut",
+      "type": "Movie",
+      "year": 1999,
+      "poster": "/posters/eyes-wide-shut.jpg",
+      "status": "OTT Release"
+    },
+    {
+      "id": 5,
+      "title": "Crawl",
+      "type": "Movie",
+      "year": 2019,
+      "poster": "/posters/crawl.jpg",
+      "status": "In Theatre"
+    }
+  ],
+  "talkOfTheTownMovies": [
+    {
+      "id": 6,
+      "title": "Vadh 2",
+      "type": "New Movie",
+      "year": 2026,
+      "poster": "/posters/vadh-2.jpg",
+      "status": "In Theatre",
+      "interested": 11200
+    },
+    {
+      "id": 7,
+      "title": "Mayasabha",
+      "type": "New Movie",
+      "year": 2026,
+      "poster": "/posters/mayasabha.jpg",
+      "status": "In Theatre",
+      "interested": 8900
+    },
+    {
+      "id": 8,
+      "title": "One Piece",
+      "type": "S02 Trailer",
+      "year": 2026,
+      "poster": "/posters/one-piece.jpg",
+      "status": "New Season",
+      "interested": 23000
+    },
+    {
+      "id": 9,
+      "title": "Mardaani 3",
+      "type": "New Movie",
+      "year": 2026,
+      "poster": "/posters/mardaani-3.jpg",
+      "status": "In Theatre",
+      "interested": 9400
+    },
+    {
+      "id": 10,
+      "title": "Send Help",
+      "type": "New Movie",
+      "year": 2026,
+      "poster": "/posters/send-help.jpg",
+      "status": "In Theatre",
+      "interested": 6700
+    },
+    {
+      "id": 11,
+      "title": "Kohrra",
+      "type": "New Season",
+      "year": 2026,
+      "poster": "/posters/kohrra.jpg",
+      "status": "In Theatre",
+      "interested": 7800
+    },
+    {
+      "id": 12,
+      "title": "Cross",
+      "type": "New Season",
+      "year": 2026,
+      "poster": "/posters/cross.jpg",
+      "status": "In Theatre",
+      "interested": 5600
+    },
+    {
+      "id": 13,
+      "title": "Marty Supreme",
+      "type": "New Movie",
+      "year": 2026,
+      "poster": "/posters/marty-supreme.jpg",
+      "status": "In Theatre",
+      "interested": 8300
+    }
+  ],
+  "upcomingMovies": [
+    {
+      "id": 14,
+      "title": "Predator: Badlands",
+      "type": "Movie",
+      "year": 2025,
+      "poster": "/posters/predator-badlands.jpg",
+      "status": "OTT Release",
+      "releaseDate": "12 Feb, 2025"
+    },
+    {
+      "id": 15,
+      "title": "Thalaivar Thambi Thalaimayil",
+      "type": "Movie",
+      "year": 2026,
+      "poster": "/posters/thalaivar-thambi.jpg",
+      "status": "OTT Release",
+      "releaseDate": "15 Feb, 2026"
+    },
+    {
+      "id": 16,
+      "title": "How to Get to Heaven from Belfast",
+      "type": "Movie",
+      "year": 2026,
+      "poster": "/posters/heaven-belfast.jpg",
+      "status": "New Show",
+      "releaseDate": "20 Feb, 2026"
+    },
+    {
+      "id": 17,
+      "title": "Bhabi Ji Ghar Par Hai",
+      "type": "Movie",
+      "year": 2026,
+      "poster": "/posters/bhabhi-ghar.jpg",
+      "status": "In Theatre",
+      "releaseDate": "25 Feb, 2026"
+    },
+    {
+      "id": 18,
+      "title": "Vadh 2",
+      "type": "Movie",
+      "year": 2026,
+      "poster": "/posters/vadh-2.jpg",
+      "status": "In Theatre",
+      "releaseDate": "28 Feb, 2026"
+    },
+    {
+      "id": 19,
+      "title": "Karikaada",
+      "type": "Movie",
+      "year": 2026,
+      "poster": "/posters/karikaada.jpg",
+      "status": "In Theatre",
+      "releaseDate": "1 Mar, 2026"
+    },
+    {
+      "id": 20,
+      "title": "Euphoria",
+      "type": "Movie",
+      "year": 2026,
+      "poster": "/posters/euphoria.jpg",
+      "status": "In Theatre",
+      "releaseDate": "5 Mar, 2026"
+    },
+    {
+      "id": 21,
+      "title": "Rubaab",
+      "type": "Movie",
+      "year": 2026,
+      "poster": "/posters/rubaab.jpg",
+      "status": "In Theatre",
+      "releaseDate": "10 Mar, 2026"
+    },
+    {
+      "id": 22,
+      "title": "With Love",
+      "type": "Movie",
+      "year": 2026,
+      "poster": "/posters/with-love.jpg",
+      "status": "In Theatre",
+      "releaseDate": "12 Mar, 2026"
+    },
+    {
+      "id": 23,
+      "title": "Honey",
+      "type": "Movie",
+      "year": 2026,
+      "poster": "/posters/honey.jpg",
+      "status": "In Theatre",
+      "releaseDate": "15 Mar, 2026"
+    }
+  ],
+  "detailedMovies": {
+    "1": {
+      "id": 1,
+      "title": "Eddie the Eagle",
+      "year": 2016,
+      "duration": "106 min",
+      "genre": ["Drama", "Sports", "Biography"],
+      "director": "Dexter Fletcher",
+      "country": "UK / USA",
+      "language": "English",
+      "ageRating": "PG",
+      "cast": [
+        { "name": "Taron Egerton", "role": "Eddie Edwards" },
+        { "name": "Hugh Jackman", "role": "Bronson Peary" },
+        { "name": "Christopher Walken", "role": "Warren Sharp" }
+      ],
+      "overview": "Eddie Edwards is an unlikely hero. With a price on his head and a need for speed, he makes an extraordinary and dangerous decision: to become a ski-jumper. Inspired by the true story, Eddie transforms himself into an athlete, risking his life and limb to achieve his Olympic dreams.",
+      "reviews": []
+    }
+  }
+}
